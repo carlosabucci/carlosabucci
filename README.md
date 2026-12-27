@@ -52,9 +52,22 @@ Atuação de ponta a ponta em uma plataforma web multi-marca de jogos em produç
 
 <br>
 
-Mineração de ofertas com agentes de IA, geração de leads B2B e tracking de campanhas.
+Mineração de ofertas com agentes de IA, geração de leads B2B, tracking de campanhas e sinais de trading — a família de produtos abaixo.
 
 `Next.js` `TypeScript` `PostgreSQL` `Python` `Rust` · **Diferencial:** motor multi-agente com revisão humana · [Portfólio](https://carlos-abucci.vercel.app)
+
+</details>
+
+<details>
+<summary><b>Kairos Miner</b> — extensão que minera ofertas escaladas na Biblioteca de Anúncios <i>(código privado)</i></summary>
+
+<br>
+
+<img width="820" alt="Dashboard do Kairos Miner" src="assets/projects/kairos-miner-dashboard.png">
+
+Extensão Chrome/Brave (Manifest V3) que varre a Biblioteca de Anúncios da Meta e classifica as ofertas por volume de anúncios, tempo no ar e teste de criativos. Roda local no navegador, com servidor de pixel próprio para atribuir vendas às campanhas.
+
+`TypeScript` `React` `Manifest V3` `TailwindCSS` · **Diferencial:** classificação de ofertas fortes, cedo demais ou velhas direto no navegador, sem backend
 
 </details>
 
