@@ -87,6 +87,19 @@ Plataforma de prospecção e CRM com automação por agentes de IA, do pipeline 
 </details>
 
 <details>
+<summary><b>Kairos Leads</b> — captação de empresas e CRM de prospecção <i>(código privado)</i></summary>
+
+<br>
+
+<img width="820" alt="Painel de prospecção do Kairos Leads" src="assets/projects/kairos-leads-inicio.png">
+
+Plataforma que descobre empresas por nicho e cidade, mede a presença digital de cada uma e leva o lead pelo funil comercial até o fechamento. Multi-tenant, com autenticação própria (Argon2id, sessões, lockout progressivo) e auditoria.
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Rust` · **Diferencial:** captação por fonte geográfica somada a um CRM com funil, orçamento, financeiro e comissões no mesmo lugar
+
+</details>
+
+<details>
 <summary><b>Cadence</b> — app de saúde e bem-estar <i>(código privado, em equipe)</i></summary>
 
 <br>
