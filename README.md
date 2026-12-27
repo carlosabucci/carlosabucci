@@ -6,10 +6,13 @@
 
 ## Stack
 
-**Front-end:** ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![PixiJS](https://img.shields.io/badge/PixiJS-8B5CF6?logoColor=white)<br>
-**Back-end:** ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)<br>
+**Front-end:** ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![PixiJS](https://img.shields.io/badge/PixiJS-8B5CF6?logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logoColor=white) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logoColor=white) ![Radix UI](https://img.shields.io/badge/Radix_UI-161618?logoColor=white)<br>
+**Back-end:** ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?logoColor=black) ![JWT/RBAC](https://img.shields.io/badge/JWT%2FRBAC-000000?logoColor=white)<br>
 **Dados e infra:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?logo=awslambda&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)<br>
-**Ferramentas:** ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
+**Automação e outros:** ![Flask](https://img.shields.io/badge/Flask-000000?logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-05998B?logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logoColor=white) ![Tauri/Rust](https://img.shields.io/badge/Tauri%2FRust-FFB13C?logoColor=black)<br>
+**Ferramentas:** ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
+
+![Top Langs](https://skillicons.dev/icons?i=js,ts,html,css,java,python,nodejs,react,reactnative,nextjs,mysql,postgresql,mongodb,docker,aws,gcp,git,github,figma,swift,kotlin&theme=dark)
 
 ## Projetos em destaque
 
@@ -24,6 +27,32 @@ Plataforma de prospecção e CRM com automação por agentes de IA, do pipeline 
 ### Cadence (código privado, em equipe)
 App de saúde e bem-estar com integração de smartwatch, construído em monorepo com backend modular<br>
 `TypeScript` `NestJS` `PostgreSQL` `Tauri` · **Diferencial:** backend modular com SSE e cofre de tokens · [Portfólio](https://carlos-abucci.vercel.app)
+
+### MonitorBoard (código privado)
+Plataforma de gestão empresarial: app desktop (Tauri + React 19) integrado a uma API REST modular em NestJS com 21 módulos — tarefas, calendário, equipes, projetos, OKRs, relatórios, financeiro, RH, recrutamento e notificações. Segurança de ponta a ponta: JWT (access/refresh), 2FA via TOTP, RBAC, rate limiting, Helmet, CORS por allowlist e logs de auditoria<br>
+`Tauri` `React` `NestJS` `Prisma` `PostgreSQL` `Redis` `Docker`
+
+### NeuralTrader (código privado)
+Motor de sinais de trading algorítmico: API FastAPI orientada a eventos com execução automática via MetaTrader 5. Motor próprio ("4 camadas + 6 gates + score") combinando regime de mercado, Smart Money Concepts e estrutura de risco, com gestão de risco automatizada (Position Guard) e backtest determinístico com validação out-of-sample<br>
+`Python` `FastAPI` `asyncio` `Pydantic v2` `pandas-ta` `WebSocket`
+
+### AçõesJá (código privado)
+Web app financeiro em Next.js App Router com RBAC no middleware (cookies de token, cargo e tier), separando rotas públicas, autenticadas, premium e admin<br>
+`React 19` `TypeScript` `TailwindCSS` `React Query` `Recharts` `Zod` `Radix UI`
+
+### Plataforma de Inteligência de Mercado (código privado)
+Descobre empresas por nicho e cidade e analisa presença digital (site, SSL, SEO, WhatsApp, redes sociais, velocidade), gerando um Score de Oportunidade de 0 a 100. Cache com TTL, coleta incremental, backoff/jitter, circuit breaker, CSRF e security headers<br>
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `shadcn/ui` `Python`
+
+## Outros repositórios
+
+| Repo | O que é |
+|---|---|
+| [process-observer](https://github.com/carlosabucci/process-observer) | Dashboard em tempo real de CPU, memória, disco, rede e processos, com alertas comportamentais. `Python` `psutil` |
+| [BoundaryControl](https://github.com/carlosabucci/BoundaryControl) | Plugin Spigot/Paper para controle de áreas restritas (arenas, PvP, eventos). `Java` |
+| [Price-Reveal](https://github.com/carlosabucci/Price-Reveal) | `Python` |
+| [Productivity-SystemTray](https://github.com/carlosabucci/Productivity-SystemTray) | `TypeScript` |
+| GithubAutomation (código privado) | Automação de fluxos GitHub. `Python` |
 
 ## Trabalhando agora
 
