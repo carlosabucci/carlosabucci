@@ -1,57 +1,36 @@
-# Carlos Eduardo Abucci Ferraz
+# Carlos Abucci · Dev Fullstack Júnior · React, TypeScript, Node.js · produtos completos, do front ao deploy
 
-Engenheiro de Software Júnior — full-stack, com foco em produto, segurança e automação.
-Autodidata há 5+ anos, cursando Engenharia de Software na UniFil (Londrina, PR).
+**Desenvolvedor Full-Stack na Jungle Gaming (jul 2026 – dez 2026), remoto**<br>
+**Construí jogos e plataforma usados em produção por parceiros internacionais**<br>
+**Migrei 4 jogos de arquitetura DOM para canvas com PixiJS, melhorando performance e manutenção**
 
-📫 eduardo.abucci@gmail.com · [LinkedIn](https://linkedin.com/in/carlosabucci)
+## Stack
 
----
+**Front-end:** ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![PixiJS](https://img.shields.io/badge/PixiJS-8B5CF6?logoColor=white)<br>
+**Back-end:** ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)<br>
+**Dados e infra:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?logo=awslambda&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)<br>
+**Ferramentas:** ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
 
-## 🧩 Cases (produtos privados/comerciais)
+## Projetos em destaque
 
-Código fechado por serem produtos de clientes/comerciais — descrição técnica e demo abaixo.
+### Kairos (código privado)
+Suíte de ferramentas para o mercado digital: mineração de ofertas com agentes de IA, geração de leads B2B e tracking de campanhas<br>
+`Next.js` `TypeScript` `PostgreSQL` `Python` `Rust` · **Diferencial:** motor multi-agente com revisão humana · [Portfólio](https://carlos-abucci.vercel.app)
 
-### MonitorBoard — Plataforma de Gestão Empresarial
-App desktop (Tauri + React 19) integrado a uma API REST modular em NestJS com 21 módulos: tarefas, calendário, equipes, projetos, OKRs, relatórios, financeiro, RH, recrutamento e notificações.
-Segurança de ponta a ponta: JWT (access/refresh), 2FA via TOTP, RBAC, rate limiting, Helmet, CORS por allowlist, logs de auditoria.
-`Tauri` `React` `NestJS` `Prisma` `PostgreSQL` `Redis` `Docker`
-<!-- Adicione aqui 1-2 prints ou um GIF curto da tela principal -->
+### ProspectFlow (código privado)
+Plataforma de prospecção e CRM com automação por agentes de IA, do pipeline ao dashboard<br>
+`React` `TypeScript` `Node.js` · **Diferencial:** arquitetura monorepo com agentes executando tarefas de CRM · [Portfólio](https://carlos-abucci.vercel.app)
 
-### NeuralTrader — Motor de Sinais de Trading Algorítmico
-API FastAPI orientada a eventos, execução automática via MetaTrader 5. Motor próprio ("4 camadas + 6 gates + score") combinando regime de mercado, Smart Money Concepts e estrutura de risco. Gestão de risco automatizada (Position Guard) e backtest determinístico com validação out-of-sample.
-`Python` `FastAPI` `asyncio` `Pydantic v2` `pandas-ta` `WebSocket`
-<!-- Adicione aqui um gráfico do backtest ou print do dashboard de sinais -->
+### Cadence (código privado, em equipe)
+App de saúde e bem-estar com integração de smartwatch, construído em monorepo com backend modular<br>
+`TypeScript` `NestJS` `PostgreSQL` `Tauri` · **Diferencial:** backend modular com SSE e cofre de tokens · [Portfólio](https://carlos-abucci.vercel.app)
 
-### AçõesJá — Web App Financeiro
-Next.js App Router com RBAC no middleware (cookies de token, cargo e tier), separando rotas públicas, autenticadas, premium e admin.
-`React 19` `TypeScript` `TailwindCSS` `React Query` `Recharts` `Zod` `Radix UI`
+## Trabalhando agora
 
-### Plataforma de Inteligência de Mercado
-Descobre empresas por nicho/cidade e analisa presença digital (site, SSL, SEO, WhatsApp, redes sociais, velocidade), gerando um Score de Oportunidade de 0-100. Cache com TTL, coleta incremental, backoff/jitter, circuit breaker, CSRF, security headers.
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` `shadcn/ui` `Python`
+Expandindo o Kairos com novos módulos (engine em Rust, tracking próprio estilo ads manager) e aplicando desenvolvimento agêntico em projetos reais todos os dias.
 
----
+## Contato
 
-## 📦 Repositórios públicos
+**Aberto a oportunidades remotas como Desenvolvedor Fullstack Júnior.**
 
-| Repo | O que é |
-|---|---|
-| [ProspectFlow](https://github.com/carlosabucci/ProspectFlow) | CRM leve de prospecção: localiza empresas, enriquece dados, pontua oportunidades e exporta planilhas. `Python` `Flask` `Playwright` |
-| [process-observer](https://github.com/carlosabucci/process-observer) | Dashboard em tempo real de CPU, memória, disco, rede e processos, com alertas comportamentais. `Python` `psutil` |
-| [GithubAutomation](https://github.com/carlosabucci/GithubAutomation) | Automação de fluxos GitHub. `Python` |
-| [BoundaryControl](https://github.com/carlosabucci/BoundaryControl) | Plugin Spigot/Paper para controle de áreas restritas (arenas, PvP, eventos). `Java` |
-| [Price-Reveal](https://github.com/carlosabucci/Price-Reveal) | `Python` |
-| [Productivity-SystemTray](https://github.com/carlosabucci/Productivity-SystemTray) | `TypeScript` |
-
----
-
-## 💻 Stack
-
-**Front-end:** React · Next.js · TypeScript · Vite · TailwindCSS · Radix UI
-**Back-end:** Node.js · NestJS · Prisma · PostgreSQL · Redis · JWT/RBAC · Zod · Swagger
-**Automação/Outros:** Python · Flask · FastAPI · Playwright · FFmpeg · Tauri/Rust
-**Ferramentas:** Git · Docker · Postman · Figma · Jest · pytest
-
----
-
-![Top Langs](https://skillicons.dev/icons?i=js,ts,html,css,java,python,nodejs,react,reactnative,nextjs,mysql,postgresql,mongodb,docker,aws,gcp,git,github,figma,swift,kotlin&theme=dark)
+[LinkedIn](https://www.linkedin.com/in/carlosabucci) · [eduardo.abucci@gmail.com](mailto:eduardo.abucci@gmail.com) · [Portfólio](https://carlos-abucci.vercel.app)
