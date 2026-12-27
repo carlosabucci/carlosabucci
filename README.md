@@ -17,7 +17,7 @@
 Suíte de ferramentas para o mercado digital: mineração de ofertas com agentes de IA, geração de leads B2B e tracking de campanhas<br>
 `Next.js` `TypeScript` `PostgreSQL` `Python` `Rust` · **Diferencial:** motor multi-agente com revisão humana · [Portfólio](https://carlos-abucci.vercel.app)
 
-### ProspectFlow (código privado)
+### [ProspectFlow](https://github.com/carlosabucci/ProspectFlow)
 Plataforma de prospecção e CRM com automação por agentes de IA, do pipeline ao dashboard<br>
 `React` `TypeScript` `Node.js` · **Diferencial:** arquitetura monorepo com agentes executando tarefas de CRM · [Portfólio](https://carlos-abucci.vercel.app)
 
