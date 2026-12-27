@@ -9,9 +9,28 @@ Desenvolvedor full stack com experiência profissional em aplicações web em pr
 ### Jungle Gaming — Desenvolvedor Full-Stack
 `jul. 2026 – dez. 2026` · Remoto
 
-Trabalhei em uma plataforma web multimarca em produção, do back office e dos componentes compartilhados no front-end aos microsserviços e funções AWS Lambda no back-end. Refatorei quatro jogos legados, substituindo a renderização baseada no DOM por canvas com PixiJS.
+Atuação de ponta a ponta em uma plataforma web multi-marca de jogos em produção: do back office e dos componentes compartilhados no front-end aos microsserviços e funções AWS Lambda no back-end, além do motor dos jogos.
 
-`React` `TypeScript` `NestJS` `AWS Lambda` `PixiJS`
+**Front-end e plataforma**
+- Boilerplate e arquitetura do zero, tanto da plataforma quanto dos jogos
+- Monorepo reestruturado em 8 micro-frontends com Module Federation
+- Migração do back office e de 3 pacotes compartilhados (autenticação, UI e verificação de identidade) de Next.js para Vite + TanStack Router, aposentando o app legado
+- Interface em 14 idiomas, com temas por marca, busca e navegação
+- Integração com serviços e provedores de terceiros, com dados em tempo real e pagamentos com criptomoedas
+- Atualizações e notificações em tempo real via WebSocket
+- Interfaces responsivas de 320 px a tablet, com acessibilidade e carregamento otimizado
+- Ambiente de desenvolvimento com mocks (MSW), rodando o front-end sem depender do back-end
+
+**Jogos**
+- Boilerplate próprio para a criação de novos jogos
+- Motor de jogos de slot em PixiJS 8
+- Porte de um jogo completo para React 19 e PixiJS 8, validado por 22 testes automatizados em Playwright
+- Quatro jogos legados baseados em DOM refatorados para canvas com PixiJS
+
+**Back-end**
+- Microsserviços NestJS e funções AWS Lambda em produção, com DTOs e tratamento de erros padronizados
+
+`React` `TypeScript` `Vite` `PixiJS` `NestJS` `AWS Lambda` `WebSocket` `Playwright`
 
 ## Stack
 
