@@ -63,13 +63,13 @@ Mineração de ofertas com agentes de IA, geração de leads B2B e tracking de c
 
 <br>
 
-![CRM de leads do ProspectFlow](assets/projects/prospectflow-crm.png)
+<img width="820" alt="CRM de leads do ProspectFlow" src="assets/projects/prospectflow-crm.png">
 
 Plataforma de prospecção e CRM com automação por agentes de IA, do pipeline ao dashboard.
 
 `React` `TypeScript` `Node.js` · **Diferencial:** arquitetura monorepo com agentes executando tarefas de CRM · [Repo](https://github.com/carlosabucci/ProspectFlow) · [Portfólio](https://carlos-abucci.vercel.app)
 
-![Painel de prospecção do ProspectFlow](assets/projects/prospectflow-dashboard.png)
+<img width="820" alt="Painel de prospecção do ProspectFlow" src="assets/projects/prospectflow-dashboard.png">
 
 </details>
 
