@@ -1,8 +1,8 @@
 # Carlos Abucci
 
-**Desenvolvedor Full Stack · React, TypeScript, Node.js** · Londrina, PR
+**Desenvolvedor Full Stack · React, TypeScript, Node.js** · Londrina, PR · [Portfólio](https://carlos-abucci.vercel.app)
 
-Desenvolvedor full stack com experiência profissional em aplicações web em produção. Trabalho com React, TypeScript e Node.js e curso Engenharia de Software na UniFil.
+Desenvolvedor full stack com experiência em produção. Na Jungle Gaming trabalhei de ponta a ponta numa plataforma multi-marca de jogos: boilerplate e arquitetura do front-end do zero, monorepo em micro-frontends, jogos em PixiJS e microsserviços NestJS com AWS Lambda. Fora do trabalho construo meus próprios produtos — ferramentas de automação com agentes de IA, app desktop em Tauri com React 19, apps web em Next.js — e uso desenvolvimento agêntico todo dia. Curso Engenharia de Software na UniFil e estou aberto a posições full stack júnior.
 
 ## Experiência
 
@@ -77,13 +77,16 @@ Descobre empresas por nicho e cidade e analisa presença digital (site, SSL, SEO
 |---|---|
 | [process-observer](https://github.com/carlosabucci/process-observer) | Dashboard em tempo real de CPU, memória, disco, rede e processos, com alertas comportamentais. `Python` `psutil` |
 | [BoundaryControl](https://github.com/carlosabucci/BoundaryControl) | Plugin Spigot/Paper para controle de áreas restritas (arenas, PvP, eventos). `Java` |
-| [Price-Reveal](https://github.com/carlosabucci/Price-Reveal) | `Python` |
-| [Productivity-SystemTray](https://github.com/carlosabucci/Productivity-SystemTray) | `TypeScript` |
+| [Price-Reveal](https://github.com/carlosabucci/Price-Reveal) | Estima o valor técnico de reconstrução de um projeto a partir de qualidade de código, maturidade de infraestrutura e práticas de engenharia. `Python` |
+| [Productivity-SystemTray](https://github.com/carlosabucci/Productivity-SystemTray) | App de bandeja do Windows com popup rápido de ferramentas, sem janela nem barra de tarefas. `Tauri` `Rust` `React` `TypeScript` |
 | GithubAutomation (código privado) | Automação de fluxos GitHub. `Python` |
 
 ## Trabalhando agora
 
-Expandindo o Kairos com novos módulos (engine em Rust, tracking próprio estilo ads manager) e aplicando desenvolvimento agêntico em projetos reais todos os dias.
+- **Kairos** — expandindo a suíte: engine em Rust, tracking próprio estilo ads manager e mineração de ofertas com agentes de IA.
+- **MonitorBoard** — app desktop em Tauri + React 19 sobre a API modular em NestJS.
+- **Cadence** — app de saúde e bem-estar em equipe, monorepo com backend modular.
+- Desenvolvimento agêntico em projeto real todo dia, com Claude Code e Codex.
 
 ## Contato
 
