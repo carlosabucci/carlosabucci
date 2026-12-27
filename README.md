@@ -1,8 +1,17 @@
-# Carlos Abucci · Dev Fullstack Júnior · React, TypeScript, Node.js · produtos completos, do front ao deploy
+# Carlos Abucci
 
-**Desenvolvedor Full-Stack na Jungle Gaming (jul 2026 – dez 2026), remoto**<br>
-**Construí jogos e plataforma usados em produção por parceiros internacionais**<br>
-**Migrei 4 jogos de arquitetura DOM para canvas com PixiJS, melhorando performance e manutenção**
+**Desenvolvedor Full Stack · React, TypeScript, Node.js** · Londrina, PR
+
+Desenvolvedor full stack com experiência profissional em aplicações web em produção. Trabalho com React, TypeScript e Node.js e curso Engenharia de Software na UniFil.
+
+## Experiência
+
+### Jungle Gaming — Desenvolvedor Full-Stack
+`jul. 2026 – dez. 2026` · Remoto
+
+Trabalhei em uma plataforma web multimarca em produção, do back office e dos componentes compartilhados no front-end aos microsserviços e funções AWS Lambda no back-end. Refatorei quatro jogos legados, substituindo a renderização baseada no DOM por canvas com PixiJS.
+
+`React` `TypeScript` `NestJS` `AWS Lambda` `PixiJS`
 
 ## Stack
 
@@ -12,7 +21,7 @@
 **Automação e outros:** ![Flask](https://img.shields.io/badge/Flask-000000?logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-05998B?logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logoColor=white) ![Tauri/Rust](https://img.shields.io/badge/Tauri%2FRust-FFB13C?logoColor=black)<br>
 **Ferramentas:** ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
 
-![Top Langs](https://skillicons.dev/icons?i=js,ts,html,css,java,python,nodejs,react,reactnative,nextjs,mysql,postgresql,mongodb,docker,aws,gcp,git,github,figma,swift,kotlin&theme=dark)
+![Stack em ícones](https://skillicons.dev/icons?i=js,ts,html,css,java,python,nodejs,react,mysql,postgresql,mongodb,docker,aws,gcp,git,github,figma,swift,kotlin&theme=dark)
 
 ## Projetos em destaque
 
