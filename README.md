@@ -6,8 +6,10 @@ Desenvolvedor full stack com experiência em produção. Na Jungle Gaming trabal
 
 ## Experiência
 
-### Jungle Gaming — Desenvolvedor Full-Stack
-`jul. 2026 – dez. 2026` · Remoto
+<details>
+<summary><b>Jungle Gaming</b> — Desenvolvedor Full-Stack · jul. 2026 – dez. 2026 · Remoto</summary>
+
+<br>
 
 Atuação de ponta a ponta em uma plataforma web multi-marca de jogos em produção: do back office e dos componentes compartilhados no front-end aos microsserviços e funções AWS Lambda no back-end, além do motor dos jogos.
 
@@ -32,6 +34,8 @@ Atuação de ponta a ponta em uma plataforma web multi-marca de jogos em produç
 
 `React` `TypeScript` `Vite` `PixiJS` `NestJS` `AWS Lambda` `WebSocket` `Playwright`
 
+</details>
+
 ## Stack
 
 **Front-end:** ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![PixiJS](https://img.shields.io/badge/PixiJS-8B5CF6?logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logoColor=white) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logoColor=white) ![Radix UI](https://img.shields.io/badge/Radix_UI-161618?logoColor=white)<br>
@@ -43,33 +47,86 @@ Atuação de ponta a ponta em uma plataforma web multi-marca de jogos em produç
 
 ## Projetos em destaque
 
-### Kairos (código privado)
-Suíte de ferramentas para o mercado digital: mineração de ofertas com agentes de IA, geração de leads B2B e tracking de campanhas<br>
+<details>
+<summary><b>Kairos</b> — suíte de ferramentas para o mercado digital <i>(código privado)</i></summary>
+
+<br>
+
+Mineração de ofertas com agentes de IA, geração de leads B2B e tracking de campanhas.
+
 `Next.js` `TypeScript` `PostgreSQL` `Python` `Rust` · **Diferencial:** motor multi-agente com revisão humana · [Portfólio](https://carlos-abucci.vercel.app)
 
-### [ProspectFlow](https://github.com/carlosabucci/ProspectFlow)
-Plataforma de prospecção e CRM com automação por agentes de IA, do pipeline ao dashboard<br>
-`React` `TypeScript` `Node.js` · **Diferencial:** arquitetura monorepo com agentes executando tarefas de CRM · [Portfólio](https://carlos-abucci.vercel.app)
+</details>
 
-### Cadence (código privado, em equipe)
-App de saúde e bem-estar com integração de smartwatch, construído em monorepo com backend modular<br>
+<details>
+<summary><b>ProspectFlow</b> — prospecção e CRM com agentes de IA</summary>
+
+<br>
+
+![CRM de leads do ProspectFlow](assets/projects/prospectflow-crm.png)
+
+Plataforma de prospecção e CRM com automação por agentes de IA, do pipeline ao dashboard.
+
+`React` `TypeScript` `Node.js` · **Diferencial:** arquitetura monorepo com agentes executando tarefas de CRM · [Repo](https://github.com/carlosabucci/ProspectFlow) · [Portfólio](https://carlos-abucci.vercel.app)
+
+![Painel de prospecção do ProspectFlow](assets/projects/prospectflow-dashboard.png)
+
+</details>
+
+<details>
+<summary><b>Cadence</b> — app de saúde e bem-estar <i>(código privado, em equipe)</i></summary>
+
+<br>
+
+App de saúde e bem-estar com integração de smartwatch, construído em monorepo com backend modular.
+
 `TypeScript` `NestJS` `PostgreSQL` `Tauri` · **Diferencial:** backend modular com SSE e cofre de tokens · [Portfólio](https://carlos-abucci.vercel.app)
 
-### MonitorBoard (código privado)
-Plataforma de gestão empresarial: app desktop (Tauri + React 19) integrado a uma API REST modular em NestJS com 21 módulos — tarefas, calendário, equipes, projetos, OKRs, relatórios, financeiro, RH, recrutamento e notificações. Segurança de ponta a ponta: JWT (access/refresh), 2FA via TOTP, RBAC, rate limiting, Helmet, CORS por allowlist e logs de auditoria<br>
+</details>
+
+<details>
+<summary><b>MonitorBoard</b> — plataforma de gestão empresarial <i>(código privado)</i></summary>
+
+<br>
+
+App desktop (Tauri + React 19) integrado a uma API REST modular em NestJS com 21 módulos — tarefas, calendário, equipes, projetos, OKRs, relatórios, financeiro, RH, recrutamento e notificações. Segurança de ponta a ponta: JWT (access/refresh), 2FA via TOTP, RBAC, rate limiting, Helmet, CORS por allowlist e logs de auditoria.
+
 `Tauri` `React` `NestJS` `Prisma` `PostgreSQL` `Redis` `Docker`
 
-### NeuralTrader (código privado)
-Motor de sinais de trading algorítmico: API FastAPI orientada a eventos com execução automática via MetaTrader 5. Motor próprio ("4 camadas + 6 gates + score") combinando regime de mercado, Smart Money Concepts e estrutura de risco, com gestão de risco automatizada (Position Guard) e backtest determinístico com validação out-of-sample<br>
+</details>
+
+<details>
+<summary><b>NeuralTrader</b> — motor de sinais de trading algorítmico <i>(código privado)</i></summary>
+
+<br>
+
+API FastAPI orientada a eventos com execução automática via MetaTrader 5. Motor próprio ("4 camadas + 6 gates + score") combinando regime de mercado, Smart Money Concepts e estrutura de risco, com gestão de risco automatizada (Position Guard) e backtest determinístico com validação out-of-sample.
+
 `Python` `FastAPI` `asyncio` `Pydantic v2` `pandas-ta` `WebSocket`
 
-### AçõesJá (código privado)
-Web app financeiro em Next.js App Router com RBAC no middleware (cookies de token, cargo e tier), separando rotas públicas, autenticadas, premium e admin<br>
+</details>
+
+<details>
+<summary><b>AçõesJá</b> — web app financeiro <i>(código privado)</i></summary>
+
+<br>
+
+Web app financeiro em Next.js App Router com RBAC no middleware (cookies de token, cargo e tier), separando rotas públicas, autenticadas, premium e admin.
+
 `React 19` `TypeScript` `TailwindCSS` `React Query` `Recharts` `Zod` `Radix UI`
 
-### Plataforma de Inteligência de Mercado (código privado)
-Descobre empresas por nicho e cidade e analisa presença digital (site, SSL, SEO, WhatsApp, redes sociais, velocidade), gerando um Score de Oportunidade de 0 a 100. Cache com TTL, coleta incremental, backoff/jitter, circuit breaker, CSRF e security headers<br>
+</details>
+
+<details>
+<summary><b>Plataforma de Inteligência de Mercado</b> — análise de presença digital <i>(código privado)</i></summary>
+
+<br>
+
+Descobre empresas por nicho e cidade e analisa presença digital (site, SSL, SEO, WhatsApp, redes sociais, velocidade), gerando um Score de Oportunidade de 0 a 100. Cache com TTL, coleta incremental, backoff/jitter, circuit breaker, CSRF e security headers.
+
 `Next.js` `TypeScript` `Prisma` `PostgreSQL` `shadcn/ui` `Python`
+
+</details>
 
 ## Outros repositórios
 
