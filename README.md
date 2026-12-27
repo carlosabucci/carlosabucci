@@ -124,6 +124,19 @@ App desktop (Tauri + React 19) integrado a uma API REST modular em NestJS com 21
 </details>
 
 <details>
+<summary><b>Kairos Trading</b> — motor de sinais e painel de execução <i>(código privado)</i></summary>
+
+<br>
+
+<img width="820" alt="Painel do Kairos Trading com dados sintéticos" src="assets/projects/kairos-trading-inicio.png">
+
+Motor em Rust com um só caminho de código para simulação e ao vivo: o custo entra antes do resultado, cada sinal é medido por R líquido depois de spread, slippage e comissão, e o painel mostra calibração, acerto líquido e leitura estatística honesta do que os números provam. A imagem é do gerador de demonstração (dados sintéticos, lado sorteado), não do mercado.
+
+`Rust` `Python` `FastAPI` `React 19` `Vite` `TailwindCSS` · **Diferencial:** nenhum resultado vale sem custo — e o painel diz explicitamente quando o efeito é indistinguível de zero
+
+</details>
+
+<details>
 <summary><b>NeuralTrader</b> — motor de sinais de trading algorítmico <i>(código privado)</i></summary>
 
 <br>
