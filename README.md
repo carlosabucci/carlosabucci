@@ -113,13 +113,15 @@ App de saúde e bem-estar com integração de smartwatch, construído em monorep
 </details>
 
 <details>
-<summary><b>MonitorBoard</b> — plataforma de gestão empresarial <i>(código privado)</i></summary>
+<summary><b>MonitorBoard</b> — plataforma de gestão empresarial</summary>
 
 <br>
 
+<img width="820" alt="Visão geral do MonitorBoard" src="assets/projects/monitorboard-overview.jpg">
+
 App desktop (Tauri + React 19) integrado a uma API REST modular em NestJS com 21 módulos — tarefas, calendário, equipes, projetos, OKRs, relatórios, financeiro, RH, recrutamento e notificações. Segurança de ponta a ponta: JWT (access/refresh), 2FA via TOTP, RBAC, rate limiting, Helmet, CORS por allowlist e logs de auditoria.
 
-`Tauri` `React` `NestJS` `Prisma` `PostgreSQL` `Redis` `Docker`
+`Tauri` `React` `NestJS` `Prisma` `PostgreSQL` `Redis` `Docker` · **Diferencial:** app desktop leve, com a empresa inteira em um só lugar · [App](https://github.com/carlosabucci/MonitorBoard) · [API](https://github.com/carlosabucci/inserth-api)
 
 </details>
 
