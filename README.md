@@ -89,7 +89,7 @@ Motor em Rust com um só caminho de código para simulação e ao vivo: o custo 
 
 <br>
 
-<img width="820" alt="Visão geral do MonitorBoard" src="assets/projects/monitorboard-overview.jpg">
+<img width="820" alt="Prévia do design do MonitorBoard" src="assets/projects/monitorboard-overview.jpg">
 
 App desktop (Tauri + React 19) com a API modular em NestJS no mesmo repositório — tarefas, calendário, equipes, projetos, OKRs, relatórios, financeiro, RH, recrutamento e notificações. Segurança de ponta a ponta: JWT (access/refresh), 2FA via TOTP, RBAC, rate limiting, Helmet, CORS por allowlist e logs de auditoria.
 
