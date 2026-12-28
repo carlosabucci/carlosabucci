@@ -54,20 +54,46 @@ Atuação de ponta a ponta em uma plataforma web multi-marca de jogos em produç
 
 Mineração de ofertas com agentes de IA, geração de leads B2B, tracking de campanhas e sinais de trading — a família de produtos abaixo.
 
-`Next.js` `TypeScript` `PostgreSQL` `Python` `Rust` · **Diferencial:** motor multi-agente com revisão humana · [Portfólio](https://carlos-abucci.vercel.app)
-
-</details>
-
-<details>
-<summary><b>Kairos Miner</b> — extensão que minera ofertas escaladas na Biblioteca de Anúncios <i>(código privado)</i></summary>
-
-<br>
+### Kairos Miner
 
 <img width="820" alt="Dashboard do Kairos Miner" src="assets/projects/kairos-miner-dashboard.png">
 
 Extensão Chrome/Brave (Manifest V3) que varre a Biblioteca de Anúncios da Meta e classifica as ofertas por volume de anúncios, tempo no ar e teste de criativos. Roda local no navegador, com servidor de pixel próprio para atribuir vendas às campanhas.
 
 `TypeScript` `React` `Manifest V3` `TailwindCSS` · **Diferencial:** classificação de ofertas fortes, cedo demais ou velhas direto no navegador, sem backend
+
+### Kairos Leads
+
+<img width="820" alt="Painel de prospecção do Kairos Leads" src="assets/projects/kairos-leads-inicio.png">
+
+<img width="820" alt="Pipeline comercial do Kairos Leads" src="assets/projects/kairos-leads-pipeline.png">
+
+Plataforma que descobre empresas por nicho e cidade, mede a presença digital de cada uma e leva o lead pelo funil comercial até o fechamento. Multi-tenant, com autenticação própria (Argon2id, sessões, lockout progressivo) e auditoria.
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Rust` · **Diferencial:** captação por fonte geográfica somada a um CRM com funil, orçamento, financeiro e comissões no mesmo lugar
+
+### Kairos Trading
+
+<img width="820" alt="Painel do Kairos Trading com dados sintéticos" src="assets/projects/kairos-trading-inicio.png">
+
+Motor em Rust com um só caminho de código para simulação e ao vivo: o custo entra antes do resultado, cada sinal é medido por R líquido depois de spread, slippage e comissão, e o painel mostra calibração, acerto líquido e leitura estatística honesta do que os números provam. A imagem é do gerador de demonstração (dados sintéticos, lado sorteado), não do mercado.
+
+`Rust` `Python` `FastAPI` `React 19` `Vite` `TailwindCSS` · **Diferencial:** nenhum resultado vale sem custo — e o painel diz explicitamente quando o efeito é indistinguível de zero
+
+**A suíte toda:** `Next.js` `TypeScript` `PostgreSQL` `Python` `Rust` · motor multi-agente com revisão humana · [Portfólio](https://carlos-abucci.vercel.app)
+
+</details>
+
+<details>
+<summary><b>MonitorBoard</b> — plataforma de gestão empresarial</summary>
+
+<br>
+
+<img width="820" alt="Visão geral do MonitorBoard" src="assets/projects/monitorboard-overview.jpg">
+
+App desktop (Tauri + React 19) com a API modular em NestJS no mesmo repositório — tarefas, calendário, equipes, projetos, OKRs, relatórios, financeiro, RH, recrutamento e notificações. Segurança de ponta a ponta: JWT (access/refresh), 2FA via TOTP, RBAC, rate limiting, Helmet, CORS por allowlist e logs de auditoria.
+
+`Tauri` `React` `NestJS` `Prisma` `PostgreSQL` `Redis` `Docker` · **Diferencial:** app desktop leve, com a empresa inteira em um só lugar · [Repo](https://github.com/carlosabucci/MonitorBoard)
 
 </details>
 
@@ -87,22 +113,7 @@ Plataforma de prospecção e CRM com automação por agentes de IA, do pipeline 
 </details>
 
 <details>
-<summary><b>Kairos Leads</b> — captação de empresas e CRM de prospecção <i>(código privado)</i></summary>
-
-<br>
-
-<img width="820" alt="Painel de prospecção do Kairos Leads" src="assets/projects/kairos-leads-inicio.png">
-
-<img width="820" alt="Pipeline comercial do Kairos Leads" src="assets/projects/kairos-leads-pipeline.png">
-
-Plataforma que descobre empresas por nicho e cidade, mede a presença digital de cada uma e leva o lead pelo funil comercial até o fechamento. Multi-tenant, com autenticação própria (Argon2id, sessões, lockout progressivo) e auditoria.
-
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Rust` · **Diferencial:** captação por fonte geográfica somada a um CRM com funil, orçamento, financeiro e comissões no mesmo lugar
-
-</details>
-
-<details>
-<summary><b>Cadence</b> — app de saúde e bem-estar <i>(código privado, em equipe)</i></summary>
+<summary><b>Cadence</b> — app de saúde e bem-estar <i>(em equipe)</i></summary>
 
 <br>
 
@@ -113,33 +124,7 @@ App de saúde e bem-estar com integração de smartwatch, construído em monorep
 </details>
 
 <details>
-<summary><b>MonitorBoard</b> — plataforma de gestão empresarial</summary>
-
-<br>
-
-<img width="820" alt="Visão geral do MonitorBoard" src="assets/projects/monitorboard-overview.jpg">
-
-App desktop (Tauri + React 19) integrado a uma API REST modular em NestJS com 21 módulos — tarefas, calendário, equipes, projetos, OKRs, relatórios, financeiro, RH, recrutamento e notificações. Segurança de ponta a ponta: JWT (access/refresh), 2FA via TOTP, RBAC, rate limiting, Helmet, CORS por allowlist e logs de auditoria.
-
-`Tauri` `React` `NestJS` `Prisma` `PostgreSQL` `Redis` `Docker` · **Diferencial:** app desktop leve, com a empresa inteira em um só lugar · [App](https://github.com/carlosabucci/MonitorBoard) · [API](https://github.com/carlosabucci/inserth-api)
-
-</details>
-
-<details>
-<summary><b>Kairos Trading</b> — motor de sinais e painel de execução <i>(código privado)</i></summary>
-
-<br>
-
-<img width="820" alt="Painel do Kairos Trading com dados sintéticos" src="assets/projects/kairos-trading-inicio.png">
-
-Motor em Rust com um só caminho de código para simulação e ao vivo: o custo entra antes do resultado, cada sinal é medido por R líquido depois de spread, slippage e comissão, e o painel mostra calibração, acerto líquido e leitura estatística honesta do que os números provam. A imagem é do gerador de demonstração (dados sintéticos, lado sorteado), não do mercado.
-
-`Rust` `Python` `FastAPI` `React 19` `Vite` `TailwindCSS` · **Diferencial:** nenhum resultado vale sem custo — e o painel diz explicitamente quando o efeito é indistinguível de zero
-
-</details>
-
-<details>
-<summary><b>NeuralTrader</b> — motor de sinais de trading algorítmico <i>(código privado)</i></summary>
+<summary><b>NeuralTrader</b> — motor de sinais de trading algorítmico</summary>
 
 <br>
 
@@ -150,7 +135,7 @@ API FastAPI orientada a eventos com execução automática via MetaTrader 5. Mot
 </details>
 
 <details>
-<summary><b>AçõesJá</b> — web app financeiro <i>(código privado)</i></summary>
+<summary><b>AçõesJá</b> — web app financeiro</summary>
 
 <br>
 
@@ -161,7 +146,7 @@ Web app financeiro em Next.js App Router com RBAC no middleware (cookies de toke
 </details>
 
 <details>
-<summary><b>Plataforma de Inteligência de Mercado</b> — análise de presença digital <i>(código privado)</i></summary>
+<summary><b>Plataforma de Inteligência de Mercado</b> — análise de presença digital</summary>
 
 <br>
 
@@ -179,7 +164,7 @@ Descobre empresas por nicho e cidade e analisa presença digital (site, SSL, SEO
 | [BoundaryControl](https://github.com/carlosabucci/BoundaryControl) | Plugin Spigot/Paper para controle de áreas restritas (arenas, PvP, eventos). `Java` |
 | [Price-Reveal](https://github.com/carlosabucci/Price-Reveal) | Estima o valor técnico de reconstrução de um projeto a partir de qualidade de código, maturidade de infraestrutura e práticas de engenharia. `Python` |
 | [Productivity-SystemTray](https://github.com/carlosabucci/Productivity-SystemTray) | App de bandeja do Windows com popup rápido de ferramentas, sem janela nem barra de tarefas. `Tauri` `Rust` `React` `TypeScript` |
-| GithubAutomation (código privado) | Automação de fluxos GitHub. `Python` |
+| GithubAutomation | Automação de fluxos GitHub. `Python` |
 
 ## Trabalhando agora
 
