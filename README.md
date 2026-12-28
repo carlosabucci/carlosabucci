@@ -48,7 +48,7 @@ Atuação de ponta a ponta em uma plataforma web multi-marca de jogos em produç
 ## Projetos em destaque
 
 <details>
-<summary><b>Kairos</b> — suíte de ferramentas para o mercado digital <i>(código privado)</i></summary>
+<summary><b>Kairos</b> — suíte de ferramentas para o mercado digital</summary>
 
 <br>
 
