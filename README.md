@@ -74,9 +74,9 @@ Plataforma que descobre empresas por nicho e cidade, mede a presença digital de
 
 ### Kairos Trading
 
-<img width="820" alt="Painel do Kairos Trading com dados sintéticos" src="assets/projects/kairos-trading-inicio.png">
+<img width="820" alt="Painel do Kairos Trading com a lista de sinais e o desempenho do dia" src="assets/projects/kairos-trading-inicio.png">
 
-Motor em Rust com um só caminho de código para simulação e ao vivo: o custo entra antes do resultado, cada sinal é medido por R líquido depois de spread, slippage e comissão, e o painel mostra calibração, acerto líquido e leitura estatística honesta do que os números provam. A imagem é do gerador de demonstração (dados sintéticos, lado sorteado), não do mercado.
+Motor em Rust com um só caminho de código para simulação e ao vivo: o custo entra antes do resultado, cada sinal é medido por R líquido depois de spread, slippage e comissão, e o painel mostra calibração, acerto líquido e leitura estatística honesta do que os números provam.
 
 `Rust` `Python` `FastAPI` `React 19` `Vite` `TailwindCSS` · **Diferencial:** nenhum resultado vale sem custo — e o painel diz explicitamente quando o efeito é indistinguível de zero
 
