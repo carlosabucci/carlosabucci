@@ -69,51 +69,54 @@ Figma · design de interfaces · Git/GitHub · Postman · FFmpeg · desenvolvime
 
 ## Projetos em destaque
 
-### MonitorBoard — plataforma de gestão empresarial
-
-<img width="820" alt="MonitorBoard" src="assets/projects/monitorboard-overview.jpg">
-
-App desktop (Tauri + React 19) com API modular em NestJS no mesmo repositório: tarefas, calendário, equipes, projetos, OKRs, relatórios, financeiro, RH, recrutamento e notificações. Segurança de ponta a ponta e arquitetura em migração para Rust + axum.
-
-`Tauri` `React 19` `NestJS` `Prisma` `PostgreSQL` `Redis` `Docker` · [Repositório](https://github.com/carlosabucci/MonitorBoard)
-
-### Cadence — saúde e bem-estar *(em equipe)*
-
-App de saúde e bem-estar com integração de smartwatch, construído em monorepo com backend modular, SSE e cofre de tokens. É a referência de arquitetura que aplico no MonitorBoard.
-
-`TypeScript` `NestJS` `PostgreSQL` `Tauri` · [Portfólio](https://carlos-abucci.vercel.app)
-
-### Kairos Miner — mineração de ofertas
-
-<img width="820" alt="Dashboard do Kairos Miner" src="assets/projects/kairos-miner-dashboard.png">
-
-Extensão Chrome/Brave (Manifest V3) que varre a Biblioteca de Anúncios da Meta e classifica ofertas por volume de anúncios, tempo no ar e teste de criativos — direto no navegador, sem backend, com servidor de pixel próprio para atribuir vendas às campanhas.
-
-`TypeScript` `React` `Manifest V3` `TailwindCSS` · [Repositório](https://github.com/carlosabucci/kairos-miner)
-
-### Kairos Leads — prospecção e CRM
-
-<img width="820" alt="Painel de prospecção do Kairos Leads" src="assets/projects/kairos-leads-inicio.png">
-
-Plataforma que descobre empresas por nicho e cidade, mede a presença digital de cada uma e leva o lead pelo funil comercial até o fechamento. Multi-tenant, com autenticação própria (Argon2id, sessões, lockout progressivo) e auditoria.
-
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Python` · [Repositório](https://github.com/carlosabucci/kairos-leads)
-
-### Kairos Trading — sinais e backtest
-
-<img width="820" alt="Painel do Kairos Trading" src="assets/projects/kairos-trading-inicio.png">
-
-Motor em Rust com um só caminho de código para simulação e ao vivo: o custo entra antes do resultado, cada sinal é medido por R líquido depois de spread, slippage e comissão, e o painel mostra calibração e leitura estatística honesta dos números.
-
-`Rust` `Python` `FastAPI` `React 19` `Vite` · [Repositório](https://github.com/carlosabucci/kairos-trading)
-
-### ProspectFlow — prospecção com agentes de IA
-
-<img width="820" alt="CRM de leads do ProspectFlow" src="assets/projects/prospectflow-crm.png">
-
-Workspace de prospecção e CRM com automação por agentes de IA, do pipeline ao dashboard.
-
-`React` `TypeScript` `Node.js` `Python` · [Repositório](https://github.com/carlosabucci/ProspectFlow)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/carlosabucci/MonitorBoard"><img width="100%" alt="MonitorBoard" src="assets/projects/monitorboard-overview.jpg"></a>
+      <br><br>
+      <strong><a href="https://github.com/carlosabucci/MonitorBoard">MonitorBoard</a></strong> — plataforma de gestão empresarial em app desktop, com tarefas, calendário, equipes, projetos, OKRs, financeiro, RH e notificações. API modular, segurança de ponta a ponta e backend em migração para Rust + axum.
+      <br><br>
+      <code>Tauri</code> <code>React 19</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/carlosabucci/kairos-miner"><img width="100%" alt="Dashboard do Kairos Miner" src="assets/projects/kairos-miner-dashboard.png"></a>
+      <br><br>
+      <strong><a href="https://github.com/carlosabucci/kairos-miner">Kairos Miner</a></strong> — extensão Chrome/Brave que varre a Biblioteca de Anúncios da Meta e classifica ofertas por volume, tempo no ar e teste de criativos, direto no navegador e sem backend.
+      <br><br>
+      <code>TypeScript</code> <code>React</code> <code>Manifest V3</code> <code>TailwindCSS</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/carlosabucci/kairos-leads"><img width="100%" alt="Painel de prospecção do Kairos Leads" src="assets/projects/kairos-leads-inicio.png"></a>
+      <br><br>
+      <strong><a href="https://github.com/carlosabucci/kairos-leads">Kairos Leads</a></strong> — prospecção e CRM que descobre empresas por nicho e cidade, mede a presença digital de cada uma e leva o lead pelo funil até o fechamento. Multi-tenant, com autenticação própria e auditoria.
+      <br><br>
+      <code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Python</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/carlosabucci/kairos-trading"><img width="100%" alt="Painel do Kairos Trading" src="assets/projects/kairos-trading-inicio.png"></a>
+      <br><br>
+      <strong><a href="https://github.com/carlosabucci/kairos-trading">Kairos Trading</a></strong> — sinais e backtest com motor em Rust: um só caminho de código para simulação e ao vivo, custo antes do resultado e leitura estatística honesta dos números.
+      <br><br>
+      <code>Rust</code> <code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>Vite</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/carlosabucci/ProspectFlow"><img width="100%" alt="CRM de leads do ProspectFlow" src="assets/projects/prospectflow-crm.png"></a>
+      <br><br>
+      <strong><a href="https://github.com/carlosabucci/ProspectFlow">ProspectFlow</a></strong> — workspace de prospecção e CRM com automação por agentes de IA, do pipeline ao dashboard.
+      <br><br>
+      <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Python</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Cadence</strong> <em>(em equipe)</em> — app de saúde e bem-estar com integração de smartwatch, construído em monorepo com backend modular, SSE e cofre de tokens. É a referência de arquitetura que aplico no MonitorBoard.
+      <br><br>
+      <code>TypeScript</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Tauri</code> · <a href="https://carlos-abucci.vercel.app">Portfólio</a>
+    </td>
+  </tr>
+</table>
 
 ### Outros projetos
 
